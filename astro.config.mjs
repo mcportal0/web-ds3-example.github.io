@@ -7,6 +7,7 @@ import react from '@astrojs/react';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'ds3comunicaciones-example.github.io',
   vite: {
     plugins: [tailwindcss()]
   },
